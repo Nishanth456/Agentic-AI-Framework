@@ -1,0 +1,29 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+# Vector Store & Embeddings
+chromadb
+pydantic
+
+# PDF Processing
+pdfminer.six
+
+# Web Search
+tavily-python
+
+# Utilities
+python-dotenv
+httpx
+requests
+
+# Optional but useful
+numpy
+pandas
+
+# For development/testing (optional)
+pytest
+black
